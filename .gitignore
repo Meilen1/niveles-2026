@@ -1,0 +1,57 @@
+# ---------------------------------------
+# Carpetas generadas por Unity
+# ---------------------------------------
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+
+# Asset Store tools (opcional, descomentar si no los versionás)
+# [Aa]ssets/AssetStoreTools*
+
+# Recorder
+[Rr]ecordings/
+
+# Gradle cache (Android)
+.gradle/
+
+# Autogenerado por Unity para Visual Studio / Rider
+.vs/
+.vsconfig
+.idea/
+ExportedObj/
+.consulo/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Unity3D cache de builds generados
+sysinfo.txt
+
+# Builds
+*.apk
+*.aab
+*.unitypackage
+*.unitypackage.meta
+*.app
+
+# Crashlytics generado
+crashlytics-build.properties
+
+# Packed addressables
+/[Aa]ssets/[Aa]ddressable[Aa]ssets[Dd]ata/*/*.
